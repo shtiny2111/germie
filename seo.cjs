@@ -64,7 +64,7 @@ function publish(items){
 }
 function describe(p){
  const fabric=p.fabric&&!p.fabric.toLowerCase().includes('đang cập nhật')?' '+p.fabric.replace(/[. ]+$/,'')+'.':'';
- return p.seoDescription|| (p.name+' của Germie Clothing, mã '+p.id+'.'+fabric+' Giá bán '+money(p.price)+'.').slice(0,160);
+ return p.seoDescription|| (p.name+' của Germie Clothing.'+fabric+' Giá bán '+money(p.price)+'.').slice(0,160);
 }
 function normalizeImage(value,origin){
  return new URL(value.startsWith('assets/')?'/'+value:value,origin).href;
@@ -99,7 +99,7 @@ function route(pathname,origin,items){
    const url=productPath(p.id), raw=p.seoTitle||p.name, description=describe(p);
    const category=categories.find(([,type])=>type===p.type)?.[0];
    const item={'@type':'Product',name:p.name,sku:p.id,brand:{'@type':'Brand',name:'Germie'},category:p.type,description,image:p.images.map(i=>normalizeImage(i,origin)),url:origin+url};
-   const body='<p>Mã sản phẩm: '+esc(p.id)+' · '+esc(p.type)+'</p><p>'+esc(description)+'</p>'+
+   const body='<p>'+esc(p.type)+'</p><p>'+esc(description)+'</p>'+
     '<img class="seo-product-image" src="'+esc(normalizeImage(p.images[0],origin))+'" alt="'+esc(p.name)+'" width="420" loading="eager">'+
     '<h2>Sản phẩm liên quan</h2>'+links(items.filter(x=>x.type===p.type&&x.id!==p.id).slice(0,4));
    return {...base,title:raw+' | '+brand,description,path:url,heading:p.name,image:p.images[0],body,schema:[

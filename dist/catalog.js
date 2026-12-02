@@ -20,12 +20,12 @@ const demoProducts = [
 const seedProducts = [
   {
     "id": "G617",
-    "name": "GERMIE Set Áo Tay Dài Phối Quần Xuông - Hàng Thiết Kế Nhà Germie | Mã: G617",
+    "name": "Set Áo Tay Dài Phối Quần Xuông",
     "type": "Set",
     "price": 265000,
     "stock": 385,
     "images": [
-      "assets/catalog-0142beece72b45c30b9d558c.jpg",
+      "assets/cover-g617.jpg",
       "assets/catalog-8694a90214827541c6d41e65.jpg",
       "assets/catalog-9d853057d635ff61a05c7c44.jpg",
       "assets/catalog-766c30e5e763f012b4be8037.jpg",
@@ -74,12 +74,12 @@ const seedProducts = [
   },
   {
     "id": "G929",
-    "name": "GERMIE Áo Sơ Mi Kèm Gile Len Đen Đính Nơ - Hàng Thiết Kế Nhà Germie | Mã: G929",
+    "name": "Áo Sơ Mi Kèm Gile Len Đen Đính Nơ",
     "type": "Áo",
     "price": 250000,
     "stock": 333,
     "images": [
-      "assets/catalog-5962f12f9b158eeeff4b574c.jpg",
+      "assets/cover-g929.jpg",
       "assets/catalog-bc309cde2c2f9b954b6c443a.jpg",
       "assets/catalog-0c39ad8e1c1944390d54c026.jpg",
       "assets/catalog-46c775c5e7d312aa4f29e364.jpg",
@@ -130,12 +130,12 @@ const seedProducts = [
   },
   {
     "id": "G744",
-    "name": "GERMIE Set Áo Babydoll Hồng Phần + Quần Xuông Bo Chun - Hàng QCCC | Mã: G744",
+    "name": "Set Áo Babydoll Hồng Phần + Quần Xuông Bo Chun",
     "type": "Set",
     "price": 290000,
     "stock": 394,
     "images": [
-      "assets/catalog-663f92da3d1b11d0b825f316.jpg",
+      "assets/cover-g744.jpg",
       "assets/catalog-ca9f12a27ff3cac7d6ee6c9a.jpg",
       "assets/catalog-5d15d73e924fe0867909a08f.jpg",
       "assets/catalog-624d1f05a9ca48739892ee77.jpg",
@@ -184,12 +184,12 @@ const seedProducts = [
   },
   {
     "id": "G177",
-    "name": "GERMIE Đầm Xuông Ren Hoa - Hàng Thiết Kế Nhà Germie | Mã: G177",
+    "name": "Đầm Xuông Ren Hoa",
     "type": "Váy",
     "price": 250000,
     "stock": 396,
     "images": [
-      "assets/catalog-9a1d712410a49a7ab93a897b.jpg",
+      "assets/cover-g177.jpg",
       "assets/catalog-992d0b8be4b602a5def12300.jpg",
       "assets/catalog-10b366c5cd43b26df1b85913.jpg",
       "assets/catalog-d68ec8e838962187f2d560ed.jpg",
@@ -237,12 +237,12 @@ const seedProducts = [
   },
   {
     "id": "G279",
-    "name": "GERMIE Áo Thun Cổ V Tay Dài Dáng Ôm - Hàng Thiết Kế Nhà Germie | Mã: G279",
+    "name": "Áo Thun Cổ V Tay Dài Dáng Ôm",
     "type": "Váy",
     "price": 170000,
     "stock": 782,
     "images": [
-      "assets/catalog-7a5f35703b680b7adcca011e.jpg",
+      "assets/cover-g279.jpg",
       "assets/catalog-bb3c12257f8092df2e8c41e8.jpg",
       "assets/catalog-5d465f50a9973ef55ae722be.jpg",
       "assets/catalog-a6471e1435417d17ea350246.jpg",
@@ -320,12 +320,12 @@ const seedProducts = [
   },
   {
     "id": "G940",
-    "name": "GERMIE  Set Áo Bèo Nhún Tay Ngắn Phối Chân Váy Đen - Hàng Thiết Kế Nhà Germie| Mã G940",
+    "name": "Set Áo Bèo Nhún Tay Ngắn Phối Chân Váy Đen",
     "type": "Váy",
     "price": 274000,
     "stock": 361,
     "images": [
-      "assets/catalog-e6ae65544396cb8bb772b71c.jpg",
+      "assets/cover-g940.jpg",
       "assets/catalog-c7bbc3d7e90d804e89cf12b3.jpg",
       "assets/catalog-0e6f2c409ff0fe2217123299.jpg",
       "assets/catalog-298158170f8280801f124fb7.jpg",
@@ -375,12 +375,12 @@ const seedProducts = [
   },
   {
     "id": "G795",
-    "name": "GERMIE Set Chấm Bi Nơ Đen - Hàng Thiết Kế Nhà Germie | Mã: G795",
+    "name": "Set Chấm Bi Nơ Đen",
     "type": "Set",
     "price": 275000,
     "stock": 357,
     "images": [
-      "assets/catalog-ecaace02c361e5c965138103.jpg",
+      "assets/cover-g795.jpg",
       "assets/catalog-d1f8f7d8bf93e8a969e5c0a5.jpg",
       "assets/catalog-66ebd2e8ed3cdf792e2a1a4d.jpg",
       "assets/catalog-1da74080bde0ef5e59bf68e7.jpg",
@@ -429,12 +429,12 @@ const seedProducts = [
   },
   {
     "id": "G418",
-    "name": "GERMIE  Áo Cổ Ren Thắt Nơ - Hàng Thiết Kế Nhà Germie | Mã: G418",
+    "name": "Áo Cổ Ren Thắt Nơ",
     "type": "Set",
     "price": 215000,
     "stock": 784,
     "images": [
-      "assets/catalog-50fc4631e961d20b53a6fadb.jpg",
+      "assets/cover-g418.jpg",
       "assets/catalog-baf3f70174c856e5be2f9bc1.jpg",
       "assets/catalog-6a7d875ff9df3a18847759d8.jpg",
       "assets/catalog-1317c912fb79efb020b474b3.jpg",
@@ -513,12 +513,12 @@ const seedProducts = [
   },
   {
     "id": "G748",
-    "name": "GERMIE Set Áo Babydoll +  Quần Đùi Màu Vàng Pastel - Hàng Thiết Kế Nhà Germie | Mã: G748",
+    "name": "Set Áo Babydoll + Quần Đùi Màu Vàng Pastel",
     "type": "Set",
     "price": 299000,
     "stock": 381,
     "images": [
-      "assets/catalog-fdea74d168aa5f5a3fa6ab0b.jpg",
+      "assets/cover-g748.jpg",
       "assets/catalog-354a5ae52ac3a1d673a9dcb9.jpg",
       "assets/catalog-f635478205ad0e121e2ff5bb.jpg",
       "assets/catalog-dff7d3ab9a4d85b0859d3f02.jpg",
@@ -567,12 +567,12 @@ const seedProducts = [
   },
   {
     "id": "G313",
-    "name": "GERMIE Set Pháp Phục \"Tỷ Muội\" Áo Tay Dày Phối Quần Ống Xuông | Mã: G313",
+    "name": "Set Pháp Phục \"Tỷ Muội\" Áo Tay Dày Phối Quần Ống Xuông",
     "type": "Set",
     "price": 310000,
     "stock": 368,
     "images": [
-      "assets/catalog-75e20a4766bac60fbcbed034.jpg",
+      "assets/cover-g313.jpg",
       "assets/catalog-22f85bd429c26ff241949541.jpg",
       "assets/catalog-b6f03bb4adfc6989f0d2cf51.jpg",
       "assets/catalog-de177f5d255d6bef0d713670.jpg",
@@ -676,12 +676,12 @@ const seedProducts = [
   },
   {
     "id": "G812",
-    "name": "GERMIE Set Áo Thun Tom & Jerry Cheese Day Phối Quần Bí - Hàng Thiết Kế Nhà Germie | Mã: G812",
+    "name": "Set Áo Thun Tom & Jerry Cheese Day Phối Quần Bí",
     "type": "Set",
     "price": 285000,
     "stock": 292,
     "images": [
-      "assets/catalog-eb2981a30fdfc1b56775f8e9.jpg",
+      "assets/cover-g812.jpg",
       "assets/catalog-f787caa2c7defef29dc11cd0.jpg",
       "assets/catalog-b7d1080d0a688308f644bde4.jpg",
       "assets/catalog-7a27bfb4dba57057fa999bd8.jpg",
@@ -730,12 +730,12 @@ const seedProducts = [
   },
   {
     "id": "G139",
-    "name": "GERMIE Áo Lệch Vai Ren Trắng - Hàng Thiết Kế Nhà Germie | Mã: G139",
+    "name": "Áo Lệch Vai Ren Trắng",
     "type": "Set",
     "price": 235000,
     "stock": 335,
     "images": [
-      "assets/catalog-3f5e8493a263962f91af9b62.jpg",
+      "assets/cover-g139.jpg",
       "assets/catalog-3988d4074c8546e13405fb1d.jpg",
       "assets/catalog-579bbc918b94eaf045b3cdb7.jpg",
       "assets/catalog-e4196a004cc774dd24eff2b7.jpg",
@@ -783,12 +783,12 @@ const seedProducts = [
   },
   {
     "id": "G669",
-    "name": "GERMIE Set Áo Thun In Ấu Phối Chân Váy Bí - Hàng Thiết Kế Nhà Germie | Mã: G669",
+    "name": "Set Áo Thun In Ấu Phối Chân Váy Bí",
     "type": "Set",
     "price": 285000,
     "stock": 389,
     "images": [
-      "assets/catalog-0743f9a307a5b6858b32c0de.jpg",
+      "assets/cover-g669.jpg",
       "assets/catalog-956a410e812f8ddc6dc0e242.jpg",
       "assets/catalog-396df6aee5144a68ed70e05d.jpg",
       "assets/catalog-ae5433c2ac1606ac6a28eb7a.jpg",
@@ -838,12 +838,12 @@ const seedProducts = [
   },
   {
     "id": "G665",
-    "name": "GERMIE Set Đũi Tay Lưng Phối Quần Đùi - Hàng Thiết Kế Nhà Germie | Mã: G665",
+    "name": "Set Đũi Tay Lưng Phối Quần Đùi",
     "type": "Set",
     "price": 285000,
     "stock": 310,
     "images": [
-      "assets/catalog-64f2bf0425076fca23b57982.jpg",
+      "assets/cover-g665.jpg",
       "assets/catalog-d058a9b9210ea9d1ec4151d2.jpg",
       "assets/catalog-d61416077ce5ec40595840fc.jpg",
       "assets/catalog-dd415c9beef03febe18ffda1.jpg",
@@ -893,12 +893,12 @@ const seedProducts = [
   },
   {
     "id": "G757",
-    "name": "GERMIE Set Yếm Chấm Bi Phối Áo Thun Trắng  - Hàng Thiết Kế Nhà Germie | Mã: G757",
+    "name": "Set Yếm Chấm Bi Phối Áo Thun Trắng",
     "type": "Set",
     "price": 275000,
     "stock": 397,
     "images": [
-      "assets/catalog-b873cc2dc1285afd1f273bfb.jpg",
+      "assets/cover-g757.jpg",
       "assets/catalog-c2937a907e15cc3f7e173152.jpg",
       "assets/catalog-dd78fc3a7ee7d11b0afd063e.jpg",
       "assets/catalog-ca328666406831ea4f361b74.jpg",
@@ -947,12 +947,12 @@ const seedProducts = [
   },
   {
     "id": "G144",
-    "name": "GERMIE Áo Sơ Mi Babydoll Sọc Xanh - Hàng Thiết Kế Nhà Germi | Mã: G144",
+    "name": "Áo Sơ Mi Babydoll Sọc Xanh",
     "type": "Set",
     "price": 205000,
     "stock": 399,
     "images": [
-      "assets/catalog-3fe1bf558615fc7b6b806b52.jpg",
+      "assets/cover-g144.jpg",
       "assets/catalog-07cbd67eb73780162929b5b8.jpg",
       "assets/catalog-3b96fdb3c70d0a2aec4faef0.jpg",
       "assets/catalog-d83ddea0238a247a1253a7af.jpg",
@@ -1001,12 +1001,12 @@ const seedProducts = [
   },
   {
     "id": "G772",
-    "name": "GERMIE Set Áo Trễ Vai Cúc Bọc Phối Chân Váy Xếp Ly - Hàng Thiết Kế Nhà Germie | Mã G772",
+    "name": "Set Áo Trễ Vai Cúc Bọc Phối Chân Váy Xếp Ly",
     "type": "Áo",
     "price": 280000,
     "stock": 400,
     "images": [
-      "assets/catalog-b969adb70cc4506694f960cb.jpg",
+      "assets/cover-g772.jpg",
       "assets/catalog-6dd7bfef5f9802d5b8f6c8ff.jpg",
       "assets/catalog-ee426cab9bffa36028e0a2e3.jpg",
       "assets/catalog-3cefa0f5533baf428cef6a09.jpg",
@@ -1055,12 +1055,12 @@ const seedProducts = [
   },
   {
     "id": "G835",
-    "name": "GERMIE - Set Áo Đắp Chéo Phối Chân Váy Tulle - Mã G835 - Hàng Quảng Châu",
+    "name": "Set Áo Đắp Chéo Phối Chân Váy Tulle",
     "type": "Set",
     "price": 295000,
     "stock": 399,
     "images": [
-      "assets/catalog-b2a15f51409ce2afae52eadc.jpg",
+      "assets/cover-g835.jpg",
       "assets/catalog-b2baa463d4164ccd9c1bff42.jpg",
       "assets/catalog-afefedd7bae7c88329055455.jpg",
       "assets/catalog-5b863dd39f53cc4a81d3ae3e.jpg",
@@ -1110,12 +1110,12 @@ const seedProducts = [
   },
   {
     "id": "G173",
-    "name": "GERMIE Set Áo Thun + Chân Váy Xếp Ly | Hàng Thiết Kế Nhà Germie",
+    "name": "Set Áo Thun + Chân Váy Xếp Ly",
     "type": "Set",
     "price": 210000,
     "stock": 399,
     "images": [
-      "assets/catalog-36604898b2f840c50a7ab191.jpg",
+      "assets/cover-g173.jpg",
       "assets/catalog-d033f1ca009a9b5cb9872cb8.jpg",
       "assets/catalog-55ef56e43cf13d07d347cf62.jpg",
       "assets/catalog-def4190bf90c1210e3233d22.jpg"
@@ -1162,12 +1162,12 @@ const seedProducts = [
   },
   {
     "id": "G431",
-    "name": "GERMIE Áo Thun Polo BBR - Hàng QCCC | Mã: G431",
+    "name": "Áo Thun Polo BBR",
     "type": "Set",
     "price": 225000,
     "stock": 50,
     "images": [
-      "assets/catalog-d1a1e45cc24b23e6ccf42c11.jpg",
+      "assets/cover-g431.jpg",
       "assets/catalog-eb57c1373108adb50a77fb26.jpg",
       "assets/catalog-9dd7e2d6282f38b75c70c440.jpg",
       "assets/catalog-7a1c5775609ace736b66f731.jpg",
@@ -1217,12 +1217,12 @@ const seedProducts = [
   },
   {
     "id": "G178",
-    "name": "GERMIE Áo Tay Dài Cổ Ren - Hàng Thiết Kế Nhà Germie | Mã: G178",
+    "name": "Áo Tay Dài Cổ Ren",
     "type": "Set",
     "price": 235000,
     "stock": 307,
     "images": [
-      "assets/catalog-1113d74ccb90ca00ebd6a569.jpg",
+      "assets/cover-g178.jpg",
       "assets/catalog-049cc291d103c60c70a49d03.jpg",
       "assets/catalog-35f74011c1f7f6ac7214be19.jpg",
       "assets/catalog-0986b558d8ed830ff6d99922.jpg",
@@ -1270,12 +1270,12 @@ const seedProducts = [
   },
   {
     "id": "G958",
-    "name": "GERMIE Set Dạ Tweed Cổ Ren Phối Chân Váy - Hàng Thiết Kế Nhà Germie | Mã: G958",
+    "name": "Set Dạ Tweed Cổ Ren Phối Chân Váy",
     "type": "Set",
     "price": 310000,
     "stock": 326,
     "images": [
-      "assets/catalog-f4c6fcfafc82a41d9c0cc077.jpg",
+      "assets/cover-g958.jpg",
       "assets/catalog-d8cf784f89d6e08e90e7a473.jpg",
       "assets/catalog-f3d39126bf948dc28d3b869a.jpg",
       "assets/catalog-67e2d91ebb5fd41f80a63ced.jpg",
@@ -1351,12 +1351,12 @@ const seedProducts = [
   },
   {
     "id": "G917",
-    "name": "GERMIE Set Polo BBR Tiểu Thư - Hàng QCCC | Mã: G917",
+    "name": "Set Polo BBR Tiểu Thư",
     "type": "Set",
     "price": 310000,
     "stock": 209,
     "images": [
-      "assets/catalog-eac3920121d330ba2d3360dc.jpg",
+      "assets/cover-g917.jpg",
       "assets/catalog-6fd25cbcd13e385df9ad1757.jpg",
       "assets/catalog-0d7b273fab9b2d1c59f94374.jpg",
       "assets/catalog-2ab9896185f9e73fc608cc20.jpg",
@@ -1404,12 +1404,12 @@ const seedProducts = [
   },
   {
     "id": "G286",
-    "name": "GERMIE Set Áo Sơ Mi Ren + Chân Váy Tafta | Hàng Thiết Kế Nhà Germie | Mã G286",
+    "name": "Set Áo Sơ Mi Ren + Chân Váy Tafta",
     "type": "Váy",
     "price": 254000,
     "stock": 7947,
     "images": [
-      "assets/catalog-4f75dc44a77d8583baf3c071.jpg",
+      "assets/cover-g286.jpg",
       "assets/catalog-657ea54ff8c994d71fc8f885.jpg",
       "assets/catalog-371d446d2312bdb9a138778e.jpg",
       "assets/catalog-033765aa15369507fee141c9.jpg",
@@ -1458,12 +1458,12 @@ const seedProducts = [
   },
   {
     "id": "G932",
-    "name": "GERMIE Set Áo Len Phối Chân Váy Xòe Tầng - Hàng Thiết Kế Nhà Germie | Mã: G932",
+    "name": "Set Áo Len Phối Chân Váy Xòe Tầng",
     "type": "Váy",
     "price": 265000,
     "stock": 3766,
     "images": [
-      "assets/catalog-45decf15a8c8c5a6c59faa10.jpg",
+      "assets/cover-g932.jpg",
       "assets/catalog-012718acef1992f41d77a216.jpg",
       "assets/catalog-89949b476d2d428dcb686cda.jpg",
       "assets/catalog-ed9e50575a57106fe350481d.jpg"
@@ -1510,12 +1510,12 @@ const seedProducts = [
   },
   {
     "id": "G988",
-    "name": "GERMIE Set Áo Babydoll Tay Dài Cổ V Phối Chân Váy Chấm Bi - Hàng Thiết Kế Nhà Germie | Mã: G988",
+    "name": "Set Áo Babydoll Tay Dài Cổ V Phối Chân Váy Chấm Bi",
     "type": "Set",
     "price": 269000,
     "stock": 225,
     "images": [
-      "assets/catalog-e4e1c6d51e5476eccf576300.jpg",
+      "assets/cover-g988.jpg",
       "assets/catalog-8fdb8353f5392f7d66e3056a.jpg",
       "assets/catalog-0c0653b8a8cac74af3aa7884.jpg",
       "assets/catalog-82c72f33cb4c5757af205dbc.jpg",
@@ -1564,12 +1564,12 @@ const seedProducts = [
   },
   {
     "id": "G277",
-    "name": "GERMIE Set Babydoll Ren Tầng - Hàng Thiết Kế | Mã: G277",
+    "name": "Set Babydoll Ren Tầng",
     "type": "Set",
     "price": 280000,
     "stock": 330,
     "images": [
-      "assets/catalog-a4d165bd23d973a152ad5c68.jpg",
+      "assets/cover-g277.jpg",
       "assets/catalog-690ce77fbf5629547dc3cc01.jpg",
       "assets/catalog-e86ae8ffe98b46db8eb9fab2.jpg",
       "assets/catalog-28a94d638aced200271a8878.jpg",
@@ -1618,12 +1618,12 @@ const seedProducts = [
   },
   {
     "id": "G919",
-    "name": "GERMIE Set Dạ Áo Phối Tơ Kèm Chân Váy Xếp Ly Xòe - Hàng Thiết Kế | Mã: G919",
+    "name": "Set Dạ Áo Phối Tơ Kèm Chân Váy Xếp Ly Xòe",
     "type": "Váy",
     "price": 380000,
     "stock": 386,
     "images": [
-      "assets/catalog-a9383a230700ab5a1e53040e.jpg",
+      "assets/cover-g919.jpg",
       "assets/catalog-93a12cf40a98051d52f609d8.jpg",
       "assets/catalog-f44dca695b31f7d80be19913.jpg",
       "assets/catalog-749a8712fd3cc8fe6f504290.jpg",
@@ -1671,12 +1671,12 @@ const seedProducts = [
   },
   {
     "id": "G842",
-    "name": "GERMIE Váy Babydoll Đen Nơ - Nhẹ Nhàng Cuốn Hút - Hàng Thiết Kế Nhà Germie | Mã: G842",
+    "name": "Váy Babydoll Đen Nơ - Nhẹ Nhàng Cuốn Hút",
     "type": "Váy",
     "price": 275000,
     "stock": 280,
     "images": [
-      "assets/catalog-e34d61319eb00c3f92f3bc33.jpg",
+      "assets/cover-g842.jpg",
       "assets/catalog-af3afe2b98d5d7e79c216da3.jpg",
       "assets/catalog-ffb18c52b1be162126d95b2d.jpg",
       "assets/catalog-3cfbe3c67737ea75a8a1b7b4.jpg",
@@ -1727,12 +1727,12 @@ const seedProducts = [
   },
   {
     "id": "G587",
-    "name": "GERMIE Set Sơ Mi Tay Phồng Phối Quần Đùi - Hàng Thiết Kế Nhà Germie | Mã: G587",
+    "name": "Set Sơ Mi Tay Phồng Phối Quần Đùi",
     "type": "Set",
     "price": 265000,
     "stock": 405,
     "images": [
-      "assets/catalog-44bc87fa391167754e6b91e6.jpg",
+      "assets/cover-g587.jpg",
       "assets/catalog-11a8a34bd7b1954de34afb4c.jpg",
       "assets/catalog-1ad27c0f45cd9408010a1601.jpg",
       "assets/catalog-b61cf5fdfe8d58360244c195.jpg",
@@ -1810,12 +1810,12 @@ const seedProducts = [
   },
   {
     "id": "G225",
-    "name": "GERMIE Áo Thun Ôm Tay Dài Phối Yếm Voan - Hàng Thiết Kế Nhà Germie | Mã: G225",
+    "name": "Áo Thun Ôm Tay Dài Phối Yếm Voan",
     "type": "Váy",
     "price": 190000,
     "stock": 393,
     "images": [
-      "assets/catalog-443cbb8a93a3fb2c215468ae.jpg",
+      "assets/cover-g225.jpg",
       "assets/catalog-c597cb2cc523cd188748abda.jpg",
       "assets/catalog-d1bbfd60cf31772c28ae19d8.jpg",
       "assets/catalog-4905eb16163770087ba315aa.jpg",
@@ -1867,12 +1867,12 @@ const seedProducts = [
   },
   {
     "id": "G980",
-    "name": "GERMIE Set Áo Tay Ngắn Hoa Đính Phối Quần Váy - Hàng Thiết Kế Nhà Germie | Mã: G980",
+    "name": "Set Áo Tay Ngắn Hoa Đính Phối Quần Váy",
     "type": "Váy",
     "price": 285000,
     "stock": 378,
     "images": [
-      "assets/catalog-d2143d49ec90fb8cb33cb578.jpg",
+      "assets/cover-g980.jpg",
       "assets/catalog-37dd46ba608f341a31271ec8.jpg",
       "assets/catalog-010b9dba3ad59f8fbad897a7.jpg",
       "assets/catalog-44728d9b092815dc7fbd6019.jpg",
@@ -1923,12 +1923,12 @@ const seedProducts = [
   },
   {
     "id": "G618",
-    "name": "GERMIE Set Áo 2 Dây Phối Quần Ngắn - Hàng Thiết Kế | Mã: G618",
+    "name": "Set Áo 2 Dây Phối Quần Ngắn",
     "type": "Set",
     "price": 300000,
     "stock": 389,
     "images": [
-      "assets/catalog-a85c955b165f54daeb33b2c2.jpg",
+      "assets/cover-g618.jpg",
       "assets/catalog-adeed2cea9feee345fa21eca.jpg",
       "assets/catalog-450832e896a4b0a1f8503b55.jpg",
       "assets/catalog-3c394289258523c620b914da.jpg",
@@ -1977,12 +1977,12 @@ const seedProducts = [
   },
   {
     "id": "G788",
-    "name": "GERMIE Set Áo Sát Nách Phối Quần Ngắn Thêu Hoa - Hàng Thiết Kế Nhà Germie | Mã: G788",
+    "name": "Set Áo Sát Nách Phối Quần Ngắn Thêu Hoa",
     "type": "Set",
     "price": 299000,
     "stock": 189,
     "images": [
-      "assets/catalog-64c802b0102f03f1d71a2a52.jpg",
+      "assets/cover-g788.jpg",
       "assets/catalog-f3649f0c338b5b53f40128ec.jpg",
       "assets/catalog-18d8706a1aec46942d567c2f.jpg",
       "assets/catalog-ee6ef34c9aa2680704186f99.jpg",
@@ -2030,12 +2030,12 @@ const seedProducts = [
   },
   {
     "id": "G723",
-    "name": "GERMIE Set Áo Babydoll Phối Viền Hoa Cúc Bọc - Hàng Thiết Kế Nhà Germie | Mã: G723",
+    "name": "Set Áo Babydoll Phối Viền Hoa Cúc Bọc",
     "type": "Set",
     "price": 264000,
     "stock": 392,
     "images": [
-      "assets/catalog-e0ddeecee7057535570581e0.jpg",
+      "assets/cover-g723.jpg",
       "assets/catalog-a1131682f10d55063cd6521e.jpg",
       "assets/catalog-d408344483287b6176992b7d.jpg",
       "assets/catalog-8a11de82842821e611db6dab.jpg",
@@ -2084,12 +2084,12 @@ const seedProducts = [
   },
   {
     "id": "G865",
-    "name": "GERMIE Set Váy Xuông Đính Hoa - Hàng Thiết Kế",
+    "name": "Set Váy Xuông Đính Hoa",
     "type": "Set",
     "price": 295000,
     "stock": 800,
     "images": [
-      "assets/catalog-5b0ba832205123961ba2a4e6.jpg",
+      "assets/cover-g865.jpg",
       "assets/catalog-013795b370223d3be8514821.jpg",
       "assets/catalog-c6a57547797f2da3098c802f.jpg",
       "assets/catalog-d081accd9b12cc87df5eea86.jpg",
@@ -2168,12 +2168,12 @@ const seedProducts = [
   },
   {
     "id": "G266",
-    "name": "GERMIE Set Áo Ren Tay Dài Phối Chân Váy - Hàng Thiết Kế Nhà Germie | mã: G266",
+    "name": "Set Áo Ren Tay Dài Phối Chân Váy",
     "type": "Set",
     "price": 275000,
     "stock": 772,
     "images": [
-      "assets/catalog-43c7e18213508492878254df.jpg",
+      "assets/cover-g266.jpg",
       "assets/catalog-71f692b0ca3750fec20cb5b6.jpg",
       "assets/catalog-592471bddcaa07e25725b7c1.jpg",
       "assets/catalog-e009d71614295cf46dca444f.jpg",
@@ -2252,12 +2252,12 @@ const seedProducts = [
   },
   {
     "id": "G496",
-    "name": "GERMIE Đầm Ren Hoa Tiểu Thư - Hàng Quảng Châu Cao Cấp | Mã: G496",
+    "name": "Đầm Ren Hoa Tiểu Thư",
     "type": "Váy",
     "price": 285000,
     "stock": 397,
     "images": [
-      "assets/catalog-ec55cc07d5e8e716f4902a52.jpg",
+      "assets/cover-g496.jpg",
       "assets/catalog-15a576e8d6330bb3337112a3.jpg",
       "assets/catalog-f2b1e05aa4e5ceddf4b37af3.jpg",
       "assets/catalog-a2657568a7857767d25ad711.jpg",
@@ -2307,12 +2307,12 @@ const seedProducts = [
   },
   {
     "id": "G957",
-    "name": "GERMIE Set Áo Đỏ Mận Hoa Nổi Phối Chân Váy - Hàng Thiết Kế Nhà Germie | Mã G957",
+    "name": "Set Áo Đỏ Mận Hoa Nổi Phối Chân Váy",
     "type": "Váy",
     "price": 285000,
     "stock": 215,
     "images": [
-      "assets/catalog-9e7fdf1e82ade991668ee700.jpg",
+      "assets/cover-g957.jpg",
       "assets/catalog-2626c669883a8243057d6c0a.jpg",
       "assets/catalog-67f8486d40c06e9d7b795f5a.jpg",
       "assets/catalog-788f81152d33f44c34aa9128.jpg",
@@ -2361,12 +2361,12 @@ const seedProducts = [
   },
   {
     "id": "G623",
-    "name": "GERMIE Set Áo Thun + Quần Bí - Hàng QCCC | Mã G623",
+    "name": "Set Áo Thun + Quần Bí",
     "type": "Set",
     "price": 280000,
     "stock": 354,
     "images": [
-      "assets/catalog-8ffa84ff9a7cdfe1fefbad54.jpg",
+      "assets/cover-g623.jpg",
       "assets/catalog-63b72c6c37c6b89bf98d3b7f.jpg",
       "assets/catalog-df2c96f3866e39bae208c2d9.jpg",
       "assets/catalog-474e7ad408df1a0e923a02af.jpg",
@@ -2414,12 +2414,12 @@ const seedProducts = [
   },
   {
     "id": "GE-43760124867",
-    "name": "GERMIE Set Áo 2 Tầng Xếp Ly Sẵn Mút Phối Chân Váy Dài Dáng Xòe",
+    "name": "Set Áo 2 Tầng Xếp Ly Sẵn Mút Phối Chân Váy Dài Dáng Xòe",
     "type": "Set",
     "price": 330000,
     "stock": 363,
     "images": [
-      "assets/catalog-b7aa3667d89652faf702d81a.jpg",
+      "assets/cover-ge-43760124867.jpg",
       "assets/catalog-8b0336f32d5f7612856be933.jpg",
       "assets/catalog-f54aedd45c4e203f836502f7.jpg",
       "assets/catalog-8a9c57692d876392a322a378.jpg",
@@ -2467,12 +2467,12 @@ const seedProducts = [
   },
   {
     "id": "G355",
-    "name": "GERMIE Set Ren Hoa Bèo Cánh Tiên - Hàng QCCC | Mã G355",
+    "name": "Set Ren Hoa Bèo Cánh Tiên",
     "type": "Set",
     "price": 330000,
     "stock": 389,
     "images": [
-      "assets/catalog-98a6a4858f8d14baf7652774.jpg",
+      "assets/cover-g355.jpg",
       "assets/catalog-a951707b00b6343bb36840fd.jpg",
       "assets/catalog-9f8c9e0346e714adcc77c815.jpg",
       "assets/catalog-6a479124c05a1adf6e57b9df.jpg"
@@ -2519,12 +2519,12 @@ const seedProducts = [
   },
   {
     "id": "G977",
-    "name": "GERMIE Set Áo Knit Dệt Lỗ Cổ Polo + Quần Short Lưng Cao | Mã: G977",
+    "name": "Set Áo Knit Dệt Lỗ Cổ Polo + Quần Short Lưng Cao",
     "type": "Váy",
     "price": 295000,
     "stock": 294,
     "images": [
-      "assets/catalog-bb2cd9b1f13f914aefdad3a4.jpg",
+      "assets/cover-g977.jpg",
       "assets/catalog-06ab4e036976f882fd662cb3.jpg",
       "assets/catalog-5b2fccf49120ef5888ad0748.jpg",
       "assets/catalog-3678474c0ebbeaaa719a3c03.jpg",
@@ -2572,12 +2572,12 @@ const seedProducts = [
   },
   {
     "id": "G614",
-    "name": "GERMIE Set Áo Ren Hoa Kèm Chân Váy Bèo - Hàng QCCC | Mã G614",
+    "name": "Set Áo Ren Hoa Kèm Chân Váy Bèo",
     "type": "Set",
     "price": 310000,
     "stock": 111,
     "images": [
-      "assets/catalog-033927f00334e81e89375f9a.jpg",
+      "assets/cover-g614.jpg",
       "assets/catalog-0baa4109834fdcb21ba258ec.jpg",
       "assets/catalog-06b2c5910f598fd4066e2079.jpg",
       "assets/catalog-89fe43d9dd0ecba1fe158d28.jpg",
@@ -2625,12 +2625,12 @@ const seedProducts = [
   },
   {
     "id": "G702",
-    "name": "GERMIE Set Áo Sát Nách + Quần Đùi - Chất Đũi Linen Hàng Quảng Châu | Mã G702",
+    "name": "Set Áo Sát Nách + Quần Đùi - Chất Đũi Linen",
     "type": "Set",
     "price": 320000,
     "stock": 105,
     "images": [
-      "assets/catalog-8369728f0dfd1f319f50220a.jpg",
+      "assets/cover-g702.jpg",
       "assets/catalog-6f7d4c28dbffc52d1142ab66.jpg",
       "assets/catalog-301077d811c5802ebf3c9ad0.jpg"
     ],
@@ -2676,12 +2676,12 @@ const seedProducts = [
   },
   {
     "id": "G234",
-    "name": "GERMIE Áo Trễ Vai Phối Ren Tay Dài - Hàng QCCC",
+    "name": "Áo Trễ Vai Phối Ren Tay Dài",
     "type": "Áo",
     "price": 250000,
     "stock": 89,
     "images": [
-      "assets/catalog-a8adc4e800fcfa5fe4b75cca.jpg",
+      "assets/cover-g234.jpg",
       "assets/catalog-5a775b58f026f39267c80b33.jpg",
       "assets/catalog-ba79a54d8cdea2ca83c7eabd.jpg",
       "assets/catalog-0d4a683b7a4f776c853c8159.jpg",
@@ -2729,12 +2729,12 @@ const seedProducts = [
   },
   {
     "id": "GE-43001024717",
-    "name": "GERMIE Set Bikini 3 Món Đi Biển - Hàng Quảng Châu",
+    "name": "Set Bikini 3 Món Đi Biển",
     "type": "Set",
     "price": 320000,
     "stock": 3065,
     "images": [
-      "assets/catalog-7cf3314b1ff0f2b2280d8185.jpg",
+      "assets/cover-ge-43001024717.jpg",
       "assets/catalog-279d3d75061e26eed0ba8634.jpg",
       "assets/catalog-c794a713a01baf42073ad7ae.jpg",
       "assets/catalog-39c60440ee12af9b3f63322a.jpg",
@@ -2782,12 +2782,12 @@ const seedProducts = [
   },
   {
     "id": "G994",
-    "name": "GERMIE Set 3 Món: Áo Khoác Dạ, Áo Thun Cổ Lọ, Chân Váy Xếp Ly - Hàng Thiết Kế Nhà Germie | Mã: G994",
+    "name": "Set 3 Món: Áo Khoác Dạ, Áo Thun Cổ Lọ, Chân Váy Xếp Ly",
     "type": "Áo",
     "price": 240000,
     "stock": 381,
     "images": [
-      "assets/catalog-647333b4ae37c894931c9efa.jpg",
+      "assets/cover-g994.jpg",
       "assets/catalog-3abb09ae7cd79d4d14b529e1.jpg",
       "assets/catalog-10266a4b4adb0fc8e0a29abe.jpg",
       "assets/catalog-406fae1727e4947c963c1b5d.jpg",
@@ -2864,12 +2864,12 @@ const seedProducts = [
   },
   {
     "id": "G925",
-    "name": "GERMIE Váy Tay Ngắn Đính Nơ Eo - Hàng Thiết Kế Nhà Germie | Mã G925",
+    "name": "Váy Tay Ngắn Đính Nơ Eo",
     "type": "Váy",
     "price": 320000,
     "stock": 3949,
     "images": [
-      "assets/catalog-1e7f7be7eddc5cbc2dfc482d.jpg",
+      "assets/cover-g925.jpg",
       "assets/catalog-bdd8309ae7f2a403da1d53f5.jpg",
       "assets/catalog-66625647f68e464dbd1be33e.jpg",
       "assets/catalog-d5932cb8c088d2948b99d878.jpg",
@@ -2917,12 +2917,12 @@ const seedProducts = [
   },
   {
     "id": "G216",
-    "name": "GERMIE Áo Cổ V Tay Dài Phối Ren - Hàng QCCC | Mã G216",
+    "name": "Áo Cổ V Tay Dài Phối Ren",
     "type": "Áo",
     "price": 210000,
     "stock": 132,
     "images": [
-      "assets/catalog-8a7ebf9d50e4ecaa556efa82.jpg",
+      "assets/cover-g216.jpg",
       "assets/catalog-6062c2ee1802d67a0e329e14.jpg",
       "assets/catalog-bca31359ec4d7595f4772c53.jpg",
       "assets/catalog-a539ae7e1017628b59487817.jpg",
@@ -2999,12 +2999,12 @@ const seedProducts = [
   },
   {
     "id": "G233",
-    "name": "GERMIE Set Jump Thô Trắng Phối Ren Tay Bèo - G233",
+    "name": "Set Jump Thô Trắng Phối Ren Tay Bèo - G233",
     "type": "Set",
     "price": 320000,
     "stock": 5959,
     "images": [
-      "assets/catalog-eae3ead2e6df81e248950fd8.jpg",
+      "assets/cover-g233.jpg",
       "assets/catalog-5a0aeba4980a3d7e42781d89.jpg",
       "assets/catalog-b2ef37515a85ae62ceebd7ee.jpg",
       "assets/catalog-13facbd1a3daedf69b640f13.jpg",
@@ -3045,12 +3045,12 @@ const seedProducts = [
   },
   {
     "id": "G541",
-    "name": "GERMIE Áo Sơ Mi Tay Dài Có Nón - Hàng QCCC | Mã G541",
+    "name": "Áo Sơ Mi Tay Dài Có Nón",
     "type": "Áo",
     "price": 199000,
     "stock": 3971,
     "images": [
-      "assets/catalog-dfb9cef36fa75401107da063.jpg",
+      "assets/cover-g541.jpg",
       "assets/catalog-05e0fa3057f9a340a1ad6dc7.jpg",
       "assets/catalog-295ddc3ad106bb4d2e1ee0c3.jpg",
       "assets/catalog-c2f5d04270bf38f022a0f11e.jpg",
@@ -3099,12 +3099,12 @@ const seedProducts = [
   },
   {
     "id": "G911",
-    "name": "GERMIE Váy Dạ Dáng Xòe Cổ Ren Ngọc - Hàng Thiết Kế Nhà Germie | Mã: G911",
+    "name": "Váy Dạ Dáng Xòe Cổ Ren Ngọc",
     "type": "Váy",
     "price": 290000,
     "stock": 334,
     "images": [
-      "assets/catalog-f19b6208a8fe5617caddaaf9.jpg",
+      "assets/cover-g911.jpg",
       "assets/catalog-5b762ea9fada822a85f7ff2b.jpg",
       "assets/catalog-d33b473cb836a0e2d93c638c.jpg",
       "assets/catalog-5652ec2f93480b74301c6d8e.jpg",
@@ -3209,12 +3209,12 @@ const seedProducts = [
   },
   {
     "id": "GE-42054125636",
-    "name": "GERMIE Đầm Cổ Polo Tay ngắn Xòe Phồng - Hàng QCCC",
+    "name": "Đầm Cổ Polo Tay ngắn Xòe Phồng",
     "type": "Váy",
     "price": 320000,
     "stock": 232,
     "images": [
-      "assets/catalog-a46fd17522cd6df01dc5b334.jpg",
+      "assets/cover-ge-42054125636.jpg",
       "assets/catalog-3997b8f5c82943d633b2a86a.jpg",
       "assets/catalog-0a4743b1db6cec1e55508d0b.jpg",
       "assets/catalog-32be1b90f5491b88fdb49936.jpg",
@@ -3320,12 +3320,12 @@ const seedProducts = [
   },
   {
     "id": "G248",
-    "name": "GERMIE Áo Sơ Mi Thiết Kế Tay Dài Dáng Rộng - Mã G248",
+    "name": "Áo Sơ Mi Thiết Kế Tay Dài Dáng Rộng",
     "type": "Áo",
     "price": 230000,
     "stock": 57,
     "images": [
-      "assets/catalog-7a7c10f951e9dca611005866.jpg",
+      "assets/cover-g248.jpg",
       "assets/catalog-0c3a2ffef324ca5651aba1a5.jpg",
       "assets/catalog-0a6e8cfad34e66ca0eb36b93.jpg",
       "assets/catalog-07354e396ed18727b9cdf3e6.jpg",
@@ -3374,12 +3374,12 @@ const seedProducts = [
   },
   {
     "id": "G426",
-    "name": "GERMIE Set Áo Cộc Tay Cổ Sen Phối Chân Váy - Hàng QCCC | Mã G426",
+    "name": "Set Áo Cộc Tay Cổ Sen Phối Chân Váy",
     "type": "Set",
     "price": 320000,
     "stock": 338,
     "images": [
-      "assets/catalog-67cbd7ab21d5f8640093e5d0.jpg",
+      "assets/cover-g426.jpg",
       "assets/catalog-c601df714d8073f00c0ef8cf.jpg",
       "assets/catalog-648d0aba7df657a4dea9848d.jpg",
       "assets/catalog-3d5e0be2cb8815bc2c4dd2d1.jpg",
@@ -3428,12 +3428,12 @@ const seedProducts = [
   },
   {
     "id": "GE-41760423037",
-    "name": "GERMIE Set Bò Lụa Lệch Vai Rúm Bèo + Quần Đùi - Hàng QCCC",
+    "name": "Set Bò Lụa Lệch Vai Rúm Bèo + Quần Đùi",
     "type": "Set",
     "price": 320000,
     "stock": 355,
     "images": [
-      "assets/catalog-459364f83d51ee80843a1687.jpg",
+      "assets/cover-ge-41760423037.jpg",
       "assets/catalog-6e321ce2675d6bc918ffb61f.jpg",
       "assets/catalog-97a4ee3b6bb91cd5cff830f9.jpg",
       "assets/catalog-049c66460bd089ba1718c28f.jpg",
@@ -3481,12 +3481,12 @@ const seedProducts = [
   },
   {
     "id": "G852",
-    "name": "GERMIE Set Áo Thun Gân + Chân Váy Maxi - Hàng Quảng Châu | Mã: G852",
+    "name": "Set Áo Thun Gân + Chân Váy Maxi",
     "type": "Set",
     "price": 290000,
     "stock": 200,
     "images": [
-      "assets/catalog-670fe3a861cbd86a868aa14f.jpg",
+      "assets/cover-g852.jpg",
       "assets/catalog-07a4784fb44346447ddff258.jpg",
       "assets/catalog-91c458f0fcd01e84e8a78597.jpg",
       "assets/catalog-71d3c6253df640eb7d16cc18.jpg",
@@ -3534,12 +3534,12 @@ const seedProducts = [
   },
   {
     "id": "G215",
-    "name": "GERMIE Set Áo Trễ Vai Ren Tay Bèo Phối Chân Váy Phồng Đính Hoa | Mã: G215",
+    "name": "Set Áo Trễ Vai Ren Tay Bèo Phối Chân Váy Phồng Đính Hoa",
     "type": "Áo",
     "price": 260000,
     "stock": 948,
     "images": [
-      "assets/catalog-25d3784327729a0ed1668c84.jpg",
+      "assets/cover-g215.jpg",
       "assets/catalog-1280033a99e588fc0c3af369.jpg",
       "assets/catalog-32f2e06333c940cdecc813a9.jpg",
       "assets/catalog-16c80bda6895f7d276aa6f08.jpg",
@@ -3644,12 +3644,12 @@ const seedProducts = [
   },
   {
     "id": "GE-41453866460",
-    "name": "GERMIE Set Jumpsuite Jean Mềm Tay Ngắn - Hàng QCCC",
+    "name": "Set Jumpsuite Jean Mềm Tay Ngắn",
     "type": "Set",
     "price": 350000,
     "stock": 90,
     "images": [
-      "assets/catalog-3ba252dc155a097b89f6230b.jpg",
+      "assets/cover-ge-41453866460.jpg",
       "assets/catalog-98b44300c653ba495596eab8.jpg",
       "assets/catalog-0da817ae6053531252afb105.jpg",
       "assets/catalog-93fd90b50aefc9fb5107339a.jpg"
@@ -3689,12 +3689,12 @@ const seedProducts = [
   },
   {
     "id": "G615",
-    "name": "GERMIE Set Áo Đũi Cổ V Bèo Tầng Kèm Quần Ngắn - Hàng QCCC | Mã G615",
+    "name": "Set Áo Đũi Cổ V Bèo Tầng Kèm Quần Ngắn",
     "type": "Áo",
     "price": 320000,
     "stock": 111,
     "images": [
-      "assets/catalog-51c683eaf874bd5345cc174e.jpg",
+      "assets/cover-g615.jpg",
       "assets/catalog-8ea0135696cba4ac10c82b9e.jpg",
       "assets/catalog-8b721a7bc55eb296c9dacaa9.jpg",
       "assets/catalog-2d70969f1c9a42efc0cbe3f0.jpg"
@@ -3741,12 +3741,12 @@ const seedProducts = [
   },
   {
     "id": "G552",
-    "name": "GERMIE Set Áo Thun Form Rộng + Quần Short Chấm Bi - Hàng Thiết Kế Nhà Germie| Mã: G552",
+    "name": "Set Áo Thun Form Rộng + Quần Short Chấm Bi",
     "type": "Set",
     "price": 255000,
     "stock": 393,
     "images": [
-      "assets/catalog-c65604d502e582f2570d33bd.jpg",
+      "assets/cover-g552.jpg",
       "assets/catalog-51d53195ef0050313ebe2076.jpg",
       "assets/catalog-af7dd723ad07cca1c6c8636c.jpg",
       "assets/catalog-9c12da4b6b04ee97ab760d55.jpg",
@@ -3796,12 +3796,12 @@ const seedProducts = [
   },
   {
     "id": "GE-40802294835",
-    "name": "GERMIE Set Áo Tay Ngắn Cổ V Bèo Tầng Kèm Quần Ống Xuông - Hàng QCCC",
+    "name": "Set Áo Tay Ngắn Cổ V Bèo Tầng Kèm Quần Ống Xuông",
     "type": "Set",
     "price": 255000,
     "stock": 85,
     "images": [
-      "assets/catalog-184f4b7005f1c257dd0f6928.jpg",
+      "assets/cover-ge-40802294835.jpg",
       "assets/catalog-e1203a128c8764208ed176e4.jpg",
       "assets/catalog-ec59b3c07ae1de924c19e2a3.jpg",
       "assets/catalog-68aa734b761ba3e0ddea1d31.jpg",
@@ -3849,12 +3849,12 @@ const seedProducts = [
   },
   {
     "id": "G616",
-    "name": "Set Áo Sát Nách Cổ V Phối Quần Ống Xuông - Hàng QCCC | Mã G616",
+    "name": "Set Áo Sát Nách Cổ V Phối Quần Ống Xuông",
     "type": "Set",
     "price": 260000,
     "stock": 145,
     "images": [
-      "assets/catalog-c4c63b3488d60c7358bf2f95.jpg",
+      "assets/cover-g616.jpg",
       "assets/catalog-3f5aed3721459207d895811e.jpg",
       "assets/catalog-a64186178899c6ba4f50d665.jpg",
       "assets/catalog-0d80376c8f459f77e6ff3263.jpg"
@@ -3894,12 +3894,12 @@ const seedProducts = [
   },
   {
     "id": "G447",
-    "name": "GERMIE Váy Chấm Bi Cổ Tròn Tay Bồng Xòe Tầng - Hàng QCCC | Mã G447",
+    "name": "Váy Chấm Bi Cổ Tròn Tay Bồng Xòe Tầng",
     "type": "Váy",
     "price": 280000,
     "stock": 167,
     "images": [
-      "assets/catalog-265a5e6dd32ebeb0a7289954.jpg",
+      "assets/cover-g447.jpg",
       "assets/catalog-72b18bb31fce08927643e4e0.jpg",
       "assets/catalog-23e8a8d8e102d874a7c9842e.jpg",
       "assets/catalog-ff5c446ff56e44bd7a24c923.jpg",
@@ -3947,12 +3947,12 @@ const seedProducts = [
   },
   {
     "id": "GE-40651727880",
-    "name": "GERMIE Áo Babydoll Tay Bồng - Hàng Quảng Châu",
+    "name": "Áo Babydoll Tay Bồng",
     "type": "Set",
     "price": 250000,
     "stock": 14,
     "images": [
-      "assets/catalog-0833529f5f66b6354243c602.jpg",
+      "assets/cover-ge-40651727880.jpg",
       "assets/catalog-3926d704e75fb756cbe812eb.jpg",
       "assets/catalog-3241ba47f4ce34b19f668a03.jpg",
       "assets/catalog-cfeb1ab98dadccb9a8231a0a.jpg",
@@ -3993,12 +3993,12 @@ const seedProducts = [
   },
   {
     "id": "GE-40450351981",
-    "name": "GERMIE Set Áo Sơ Mi Xanh Tay Dài Dây Thắt - Hàng Quảng Châu",
+    "name": "Set Áo Sơ Mi Xanh Tay Dài Dây Thắt",
     "type": "Set",
     "price": 320000,
     "stock": 5,
     "images": [
-      "assets/catalog-cc6ff3e396992bacd30e8902.jpg",
+      "assets/cover-ge-40450351981.jpg",
       "assets/catalog-67efd7af46a859637c144140.jpg",
       "assets/catalog-54d6e587c351bacc9740cf4c.jpg",
       "assets/catalog-1bfd1771d4a0c29f0a2b85dc.jpg",
@@ -4039,12 +4039,12 @@ const seedProducts = [
   },
   {
     "id": "G202",
-    "name": "GERMIE Set Áo + Quần Short Cộc Gió Thêu Chữ - Hàng  Quảng Châu | Mã G202",
+    "name": "Set Áo + Quần Short Cộc Gió Thêu Chữ",
     "type": "Set",
     "price": 320000,
     "stock": 52,
     "images": [
-      "assets/catalog-bf28013f4c45247c647de7af.jpg",
+      "assets/cover-g202.jpg",
       "assets/catalog-7ceb59647779385dcff79f39.jpg",
       "assets/catalog-963ae8633748128b81365608.jpg",
       "assets/catalog-0de93aa168dd4611f92d581f.jpg"
@@ -4084,12 +4084,12 @@ const seedProducts = [
   },
   {
     "id": "G231",
-    "name": "GERMIE Set Sơ Mi Đũi Tay Dài Phối Quần Đùi - Hàng Quảng Châu | Mã G231",
+    "name": "Set Sơ Mi Đũi Tay Dài Phối Quần Đùi",
     "type": "Set",
     "price": 320000,
     "stock": 90,
     "images": [
-      "assets/catalog-cde9121e654d7da98ca4aa92.jpg",
+      "assets/cover-g231.jpg",
       "assets/catalog-42d0c96be51ffb0edcabfe22.jpg",
       "assets/catalog-fd4e81ec393af40c475ff2de.jpg",
       "assets/catalog-5ad306883cf1e4dd94d5b329.jpg",
@@ -4130,12 +4130,12 @@ const seedProducts = [
   },
   {
     "id": "22193",
-    "name": "GERMIE Set Áo Thun Phối Quần Xuông Smile Icon - 22193",
+    "name": "Set Áo Thun Phối Quần Xuông Smile Icon - 22193",
     "type": "Set",
     "price": 290000,
     "stock": 2981,
     "images": [
-      "assets/catalog-288ad9491c3e920500e9c017.jpg",
+      "assets/cover-22193.jpg",
       "assets/catalog-0683cbcec033a75ff1508d61.jpg",
       "assets/catalog-853a8a7d3217e608a7380686.jpg",
       "assets/catalog-2136249c77282e828a388b2b.jpg",
@@ -4181,12 +4181,12 @@ const seedProducts = [
   },
   {
     "id": "GE-29770690739",
-    "name": "Set Áo Tay Dài Cổ Kéo Phối Chân Váy Xếp Ly - Hàng Quảng Châu",
+    "name": "Set Áo Tay Dài Cổ Kéo Phối Chân Váy Xếp Ly",
     "type": "Set",
     "price": 320000,
     "stock": 2968,
     "images": [
-      "assets/catalog-d591b0d41c5dda4ac2d6922b.jpg",
+      "assets/cover-ge-29770690739.jpg",
       "assets/catalog-07278b65da467a32ec33f9d3.jpg",
       "assets/catalog-e8ddd3e5aac9469fca5632c8.jpg",
       "assets/catalog-8bf968bce6c9d4fcda65446b.jpg"
@@ -4226,12 +4226,12 @@ const seedProducts = [
   },
   {
     "id": "GE-29736438535",
-    "name": "Set Áo Sơ Mi Kèm Quần Ống Xuông - Hàng Quảng Châu",
+    "name": "Set Áo Sơ Mi Kèm Quần Ống Xuông",
     "type": "Set",
     "price": 320000,
     "stock": 2977,
     "images": [
-      "assets/catalog-e5213234459cf6788dcd792a.jpg",
+      "assets/cover-ge-29736438535.jpg",
       "assets/catalog-f2b5b05b05fcfb38f446e8e1.jpg",
       "assets/catalog-04fd6ab3d1a9893190a5fa22.jpg",
       "assets/catalog-a2ce720b13ba116504e3c940.jpg",
@@ -4279,12 +4279,12 @@ const seedProducts = [
   },
   {
     "id": "GE-29466291045",
-    "name": "Set Áo Sơ Mi BBR Phối Quần Đùi - Hàng Quảng Châu",
+    "name": "Set Áo Sơ Mi BBR Phối Quần Đùi",
     "type": "Set",
     "price": 299000,
     "stock": 2986,
     "images": [
-      "assets/catalog-e34b9ea186208c2bc2b8df18.jpg",
+      "assets/cover-ge-29466291045.jpg",
       "assets/catalog-e5c833db989ef76f8e2b234e.jpg",
       "assets/catalog-da46454a1701c47e02aa69dc.jpg",
       "assets/catalog-44b0ef56c2e09f799ed0eb68.jpg",
@@ -4325,12 +4325,12 @@ const seedProducts = [
   },
   {
     "id": "GE-29334952876",
-    "name": "GERMIE Set Áo Tay Phồng Ren Hoa Kèm Quần Đùi - Hàng Quảng Châu",
+    "name": "Set Áo Tay Phồng Ren Hoa Kèm Quần Đùi",
     "type": "Set",
     "price": 350000,
     "stock": 5994,
     "images": [
-      "assets/catalog-c56ea5a27e4471e396b217db.jpg",
+      "assets/cover-ge-29334952876.jpg",
       "assets/catalog-d5c31af9b7f1840d6d9e9a55.jpg",
       "assets/catalog-e5234d9a6e56c062210c70d3.jpg",
       "assets/catalog-621b9d48026236b07ac373f6.jpg",
@@ -4372,12 +4372,12 @@ const seedProducts = [
   },
   {
     "id": "GE-28435024202",
-    "name": "GERMIE Set Kaki Tay Ngắn Cổ Tròn + Quần Đùi - Hàng Quảng Châu",
+    "name": "Set Kaki Tay Ngắn Cổ Tròn + Quần Đùi",
     "type": "Set",
     "price": 320000,
     "stock": 2992,
     "images": [
-      "assets/catalog-afd413a3b0f22dd41accd93b.jpg",
+      "assets/cover-ge-28435024202.jpg",
       "assets/catalog-4639bf2d27d98f6bc1483b10.jpg",
       "assets/catalog-b9e81d0d50973a6a1ac3ed4c.jpg",
       "assets/catalog-938686ab01dcd17d8d7cd3b3.jpg",
@@ -4420,12 +4420,12 @@ const seedProducts = [
   },
   {
     "id": "GE-27586438562",
-    "name": "Set Áo Sơ Mi Đũi Nơ Kèm Chân Váy Dáng Dài - Hàng Quảng Châu",
+    "name": "Set Áo Sơ Mi Đũi Nơ Kèm Chân Váy Dáng Dài",
     "type": "Set",
     "price": 320000,
     "stock": 2919,
     "images": [
-      "assets/catalog-cf980110edd89434266e7c09.jpg",
+      "assets/cover-ge-27586438562.jpg",
       "assets/catalog-496971d09bc5ccb640d5d09c.jpg",
       "assets/catalog-5c03f7bb3aebceb2cd61c6f9.jpg",
       "assets/catalog-ac22290d097b4b09edbc3199.jpg",
@@ -4470,12 +4470,12 @@ const seedProducts = [
   },
   {
     "id": "GE-27430956921",
-    "name": "GERMIE Set Áo Ren Tiểu Thư Tay Dài Cổ Nơ Thắt Kèm Quần Tafta Khóa Kéo - Hàng Quảng Châu",
+    "name": "Set Áo Ren Tiểu Thư Tay Dài Cổ Nơ Thắt Kèm Quần Tafta Khóa Kéo",
     "type": "Set",
     "price": 320000,
     "stock": 2978,
     "images": [
-      "assets/catalog-396c4c0e0dd76795d3eaa061.jpg",
+      "assets/cover-ge-27430956921.jpg",
       "assets/catalog-a48a68a03a98f2fa0d2e48db.jpg",
       "assets/catalog-e95b625b5d8c5f9c2745efaa.jpg",
       "assets/catalog-657c306e261f42ff1038ff7c.jpg",
@@ -4518,12 +4518,12 @@ const seedProducts = [
   },
   {
     "id": "GE-27333849485",
-    "name": "GERMIE Set Áo 2 Dây + Quần Dài - Hàng QCCC | Màu Hồng & Trắng | Mã G431",
+    "name": "Set Áo 2 Dây + Quần Dài - | Màu Hồng & Trắng",
     "type": "Set",
     "price": 280000,
     "stock": 3125,
     "images": [
-      "assets/catalog-e5bfe34d81f03109f0950c08.jpg",
+      "assets/cover-ge-27333849485.jpg",
       "assets/catalog-51ddd43f78b4fd00bde837ba.jpg",
       "assets/catalog-2a6175b7c951b8ad315f3516.jpg",
       "assets/catalog-8aef5f2f1d048cbe5883700b.jpg",
@@ -4586,12 +4586,12 @@ const seedProducts = [
   },
   {
     "id": "GE-27107150843",
-    "name": "Set Áo Lưới Phối Chân Váy kaki - Hàng Quảng Châu Cao Cấp",
+    "name": "Set Áo Lưới Phối Chân Váy kaki",
     "type": "Set",
     "price": 280000,
     "stock": 5999,
     "images": [
-      "assets/catalog-1f6057f132604bfa96eaf7b9.jpg",
+      "assets/cover-ge-27107150843.jpg",
       "assets/catalog-6388456343f566d73f3fbc46.jpg",
       "assets/catalog-48a9f08b79eea4ec646512b1.jpg",
       "assets/catalog-5149d901fcf39660af1d9c5f.jpg"
@@ -4631,12 +4631,12 @@ const seedProducts = [
   },
   {
     "id": "GE-26485272341",
-    "name": "Váy Tay Phồng Cổ Tim Tơ Quảng Châu",
+    "name": "Váy Tay Phồng Cổ Tim Tơ",
     "type": "Váy",
     "price": 320000,
     "stock": 7994,
     "images": [
-      "assets/catalog-7eaebf8b3b7334ab3c93262c.jpg",
+      "assets/cover-ge-26485272341.jpg",
       "assets/catalog-87f025919fec012d29d7ebb0.jpg",
       "assets/catalog-eca091735013217c26a1f34d.jpg",
       "assets/catalog-cc6f6b521bcdc7d581b17bf3.jpg",
@@ -4712,12 +4712,12 @@ const seedProducts = [
   },
   {
     "id": "GE-26366295579",
-    "name": "Set Áo Trễ Vai Thun Gân Phối Chân Váy Lụa Dáng Dài - Hàng Quảng Châu",
+    "name": "Set Áo Trễ Vai Thun Gân Phối Chân Váy Lụa Dáng Dài",
     "type": "Set",
     "price": 299000,
     "stock": 5995,
     "images": [
-      "assets/catalog-4bd102516afb3685bc268010.jpg",
+      "assets/cover-ge-26366295579.jpg",
       "assets/catalog-5f4fba568ca1e9608fa2dc65.jpg",
       "assets/catalog-bc2cd9e05abac8fe4cc00960.jpg"
     ],
@@ -4756,12 +4756,12 @@ const seedProducts = [
   },
   {
     "id": "GE-26233164091",
-    "name": "Set Áo Sơ Mi Cổ Hoa Phối Chân Váy Dáng Dài - Hàng Quảng Châu",
+    "name": "Set Áo Sơ Mi Cổ Hoa Phối Chân Váy Dáng Dài",
     "type": "Set",
     "price": 360000,
     "stock": 284,
     "images": [
-      "assets/catalog-dbe6af6870e4927db93e463a.jpg",
+      "assets/cover-ge-26233164091.jpg",
       "assets/catalog-b126079489ecd7111ec2052d.jpg",
       "assets/catalog-310c6ebbde76ad71312a5b88.jpg",
       "assets/catalog-036a35bc8bc3430ea7bafc59.jpg"
@@ -4801,12 +4801,12 @@ const seedProducts = [
   },
   {
     "id": "GE-25783257506",
-    "name": "Set Áo Trễ Vai Đính Hoa Cổ + Tay Áo Phối Quần - Hàng Quảng Châu Cao Cấp",
+    "name": "Set Áo Trễ Vai Đính Hoa Cổ + Tay Áo Phối Quần",
     "type": "Set",
     "price": 280000,
     "stock": 5965,
     "images": [
-      "assets/catalog-e4798d6c1b4da21e0df18052.jpg",
+      "assets/cover-ge-25783257506.jpg",
       "assets/catalog-085ba3f94227d0492d8829ba.jpg",
       "assets/catalog-6f420574d51700846af752aa.jpg",
       "assets/catalog-07a717a3f8095cb26cd3280f.jpg"
@@ -4867,12 +4867,12 @@ const seedProducts = [
   },
   {
     "id": "GE-25654588321",
-    "name": "[Thanh Nga Design] Set Áo Tay Dài Phối Chân Váy Da - Hàng Quảng Châu Cao Cấp",
+    "name": "[Thanh Nga Design] Set Áo Tay Dài Phối Chân Váy Da",
     "type": "Set",
     "price": 280000,
     "stock": 1499,
     "images": [
-      "assets/catalog-57e7090404207bbd176254a6.jpg",
+      "assets/cover-ge-25654588321.jpg",
       "assets/catalog-def5702384629687e3ee217d.jpg"
     ],
     "fabric": "Set Áo Tay Dài Phối Chân Váy Da - Hàng Quảng Châu Cao Cấp từ Thanh Nga Design\n\nMô tả sản phẩm:\n\nÁo Tay Dài:\n\nThiết kế áo tay dài mang đến sự ấm áp và lịch lãm cho người mặc.\nChất liệu cao cấp giúp áo vừa vặn, tạo ra vóc dáng thon gọn và sang trọng.\nĐường may tỉ mỉ, chắc chắn, đảm bảo sự bền bỉ và chất lượng cao.\nChân Váy Da:\n\nPhối chân váy da mang lại vẻ ngoại hình sang trọng và quyến rũ.\nChất liệu da cao cấp, mềm mại, thoải mái và bền bỉ.\nThiết kế ôm vừa vặn, tôn lên đường cong nữ tính.\nHàng Quảng Châu Cao Cấp:\n\nSản phẩm được nhập khẩu trực tiếp từ Quảng Châu, nơi nổi tiếng với ngành công nghiệp thời trang cao cấp.\nChất lượng đỉnh cao, đảm bảo sự hài lòng của khách hàng khó tính nhất.\nPhối Màu Tinh Tế:\n\nSự kết hợp màu sắc tinh tế, phản ánh sự trẻ trung và hiện đại.\nPhối màu dễ dàng kết hợp với các phụ kiện và giày dép khác nhau.\nPhong Cách Thanh Lịch:\n\nThích hợp cho các buổi tiệc, sự kiện quan trọng hoặc những dịp cần phải trang trí đẹp và sang trọng.\nDễ dàng mix & match với các phụ kiện để tạo nên nhiều phong cách khác nhau.\nSize Đa Dạng:\n\nSet áo váy được sản xuất với nhiều size khác nhau, phục vụ nhu cầu của đa dạng đối tượng khách hàng.\nSet Áo Tay Dài Phối Chân Váy Da của Thanh Nga Design không chỉ là sản phẩm thời trang mà còn là biểu tượng của phong cách và đẳng cấp. Hãy để bản thân bạn tỏa sáng trong mọi bữa tiệc và sự kiện với set trang phục này.",
@@ -4910,12 +4910,12 @@ const seedProducts = [
   },
   {
     "id": "G127",
-    "name": "GERMIE Set Áo Thun Phối Chân Váy Phồng - Hàng QCCC | Mã: G127",
+    "name": "Set Áo Thun Phối Chân Váy Phồng",
     "type": "Set",
     "price": 280000,
     "stock": 11991,
     "images": [
-      "assets/catalog-0bd7070f83b12c7ae95c1c48.jpg",
+      "assets/cover-g127.jpg",
       "assets/catalog-03a9053e922317c5f0cc3cce.jpg",
       "assets/catalog-5619af5bdeae3a1907e5597f.jpg",
       "assets/catalog-f3f127b8977a1fb19cadbff2.jpg",
@@ -4978,12 +4978,12 @@ const seedProducts = [
   },
   {
     "id": "GE-25295219120",
-    "name": "GERMIE Set Áo Sơ Mi Đũi Xoắn Cổ V Kèm Quần Ống Xuông",
+    "name": "Set Áo Sơ Mi Đũi Xoắn Cổ V Kèm Quần Ống Xuông",
     "type": "Set",
     "price": 280000,
     "stock": 44,
     "images": [
-      "assets/catalog-ef28b9e8f91c1a836c4c6506.jpg",
+      "assets/cover-ge-25295219120.jpg",
       "assets/catalog-dd6eaae0f950f0b1b73de645.jpg",
       "assets/catalog-9524e13fdec623143ae5a449.jpg",
       "assets/catalog-87962c28376a145418efdc45.jpg",
@@ -5024,12 +5024,12 @@ const seedProducts = [
   },
   {
     "id": "GE-25021248765",
-    "name": "GERMIE Đầm Phồng Sát Nách Cổ Bẻ - Hàng Quảng Châu",
+    "name": "Đầm Phồng Sát Nách Cổ Bẻ",
     "type": "Váy",
     "price": 280000,
     "stock": 11989,
     "images": [
-      "assets/catalog-2bfc24700efafb75be9a88d5.jpg",
+      "assets/cover-ge-25021248765.jpg",
       "assets/catalog-6347b36dded64cbbfe128dc0.jpg",
       "assets/catalog-0f721d0d665b62a40a604626.jpg",
       "assets/catalog-2e4b3e4f3973d5ea5bde868f.jpg",
@@ -5094,12 +5094,12 @@ const seedProducts = [
   },
   {
     "id": "G181",
-    "name": "GERMIE Áo Blouse Ren Tay Dài Tiểu Thư - Hàng Thiết Kế Nhà Germie | Mã: G181",
+    "name": "Áo Blouse Ren Tay Dài Tiểu Thư",
     "type": "Set",
     "price": 235000,
     "stock": 351,
     "images": [
-      "assets/catalog-d75b6079d58dc29339e7f0bf.jpg",
+      "assets/cover-g181.jpg",
       "assets/catalog-412bcc96ebc7e0d1582688aa.jpg",
       "assets/catalog-ea62d934859fd6de71d5a942.jpg",
       "assets/catalog-0e2601ece084823ad8baac8e.jpg",
@@ -5154,7 +5154,7 @@ const seedProducts = [
     "price": 380000,
     "stock": 5985,
     "images": [
-      "assets/catalog-5050286cee42d7260f28985a.jpg",
+      "assets/cover-ge-24658323982.jpg",
       "assets/catalog-d7cb0c27683f2b27d801cc8d.jpg",
       "assets/catalog-d4bf1f6b51b172f41ee21399.jpg",
       "assets/catalog-cef51d0b8662ce77638d61a7.jpg",
@@ -5262,12 +5262,12 @@ const seedProducts = [
   },
   {
     "id": "GE-24517611107",
-    "name": "[Thanh Nga Clothing] Set Áo Yếm Bèo Tầng Nhiều Lớp Phối Chân Váy - Hàng Quảng Châu Cao Cấp",
+    "name": "[Thanh Nga Clothing] Set Áo Yếm Bèo Tầng Nhiều Lớp Phối Chân Váy",
     "type": "Set",
     "price": 280000,
     "stock": 5995,
     "images": [
-      "assets/catalog-aeaa355ba0c34584ba661e63.jpg",
+      "assets/cover-ge-24517611107.jpg",
       "assets/catalog-e6daed1eea15329013ded230.jpg",
       "assets/catalog-2eff596046ac5fd9f6a6045f.jpg",
       "assets/catalog-22f2ce7d45650ab3d54812fb.jpg"
@@ -5307,12 +5307,12 @@ const seedProducts = [
   },
   {
     "id": "GE-24343958243",
-    "name": "GERMIE Set Áo Thun Gấu Kèm Váy Ren - Quảng Châu",
+    "name": "Set Áo Thun Gấu Kèm Váy Ren",
     "type": "Set",
     "price": 320000,
     "stock": 297,
     "images": [
-      "assets/catalog-26afd08e57c1f6cc7fceae27.jpg",
+      "assets/cover-ge-24343958243.jpg",
       "assets/catalog-14ec5a42d318f02ef266501b.jpg",
       "assets/catalog-68a4b44371b96812fb70bc58.jpg",
       "assets/catalog-815ebb2dc73dd00b93c30945.jpg"
@@ -5352,12 +5352,12 @@ const seedProducts = [
   },
   {
     "id": "GE-24311610920",
-    "name": "GERMIE Set Pháp Phục Hoa Thêu, Quần Lụa Xuông - Hàng Quảng Châu Cao Cấp",
+    "name": "Set Pháp Phục Hoa Thêu, Quần Lụa Xuông",
     "type": "Set",
     "price": 274000,
     "stock": 17928,
     "images": [
-      "assets/catalog-617187e0e0aaa89656919191.jpg",
+      "assets/cover-ge-24311610920.jpg",
       "assets/catalog-aaf74b2b31939a8b5f8c8c52.jpg",
       "assets/catalog-348d9955f702e4d1342cb2c3.jpg",
       "assets/catalog-4c00a485aab2db7e11c05868.jpg",
@@ -5440,12 +5440,12 @@ const seedProducts = [
   },
   {
     "id": "GE-24267945225",
-    "name": "[Thanh Nga Clothing]   Set Áo Đen Cổ Ren Phối Chân Váy Xếp Ly Dáng Dài - Hàng Quảng Châu Cao Cấp",
+    "name": "[Thanh Nga Clothing] Set Áo Đen Cổ Ren Phối Chân Váy Xếp Ly Dáng Dài",
     "type": "Set",
     "price": 280000,
     "stock": 3000,
     "images": [
-      "assets/catalog-dff652240e057cb1b405f5ed.jpg",
+      "assets/cover-ge-24267945225.jpg",
       "assets/catalog-4d652d4b2eff1f2b32a6923b.jpg",
       "assets/catalog-c936b0540dc7d3258621ee65.jpg",
       "assets/catalog-a63e583b4eb5eff046753ab5.jpg"
@@ -5485,12 +5485,12 @@ const seedProducts = [
   },
   {
     "id": "GE-23918149586",
-    "name": "Đầm Xuông  Form rộng - Hàng Quảng châu",
+    "name": "Đầm Xuông Form rộng",
     "type": "Váy",
     "price": 230000,
     "stock": 786,
     "images": [
-      "assets/catalog-d58baabb33435cc3e4e072c8.jpg",
+      "assets/cover-ge-23918149586.jpg",
       "assets/catalog-29b0ade1eb4aa9d4afbbeca0.jpg",
       "assets/catalog-93ea486dfa1cb92a2ebf59cf.jpg",
       "assets/catalog-6e4c216260f7a96ecf3e1d87.jpg"
@@ -5593,12 +5593,12 @@ const seedProducts = [
   },
   {
     "id": "GE-23483682432",
-    "name": "[Thanh Nga Clothing] Váy Tay Dài Xòe Phồng - Hàng Quảng Châu Loại 1",
+    "name": "[Thanh Nga Clothing] Váy Tay Dài Xòe Phồng - Loại 1",
     "type": "Set",
     "price": 199000,
     "stock": 11995,
     "images": [
-      "assets/catalog-46e55011977d90cf0215a0f8.jpg",
+      "assets/cover-ge-23483682432.jpg",
       "assets/catalog-01a0ecb124cecc35fc3abecd.jpg",
       "assets/catalog-2856e89725fa0ca518f73d51.jpg",
       "assets/catalog-d12754cf82237b1f0d91315e.jpg",
@@ -5668,7 +5668,7 @@ const seedProducts = [
     "price": 210000,
     "stock": 229,
     "images": [
-      "assets/catalog-76ea3d458c4a007ebcff032f.jpg",
+      "assets/cover-ge-23417093130.jpg",
       "assets/catalog-8dbbedc8a489cd80a88e8b98.jpg",
       "assets/catalog-e407e8f8b2637dc7d404bd52.jpg",
       "assets/catalog-0a69eeb415abe48cfeef2396.jpg"
@@ -5715,12 +5715,12 @@ const seedProducts = [
   },
   {
     "id": "GE-22856778441",
-    "name": "Set Áo Trễ Vai Phối Chân Váy Tafta - Hàng Quảng Châu Loai 1",
+    "name": "Set Áo Trễ Vai Phối Chân Váy Tafta - Loai 1",
     "type": "Set",
     "price": 280000,
     "stock": 4991,
     "images": [
-      "assets/catalog-94b13bd49241767103e8e423.jpg",
+      "assets/cover-ge-22856778441.jpg",
       "assets/catalog-843c0ebb4c4546d9594016f1.jpg",
       "assets/catalog-46d53eec24cd2235d8d74e9a.jpg",
       "assets/catalog-97619bf0938c50749b7b5cd7.jpg"
@@ -5781,12 +5781,12 @@ const seedProducts = [
   },
   {
     "id": "G121",
-    "name": "GERMIE Set Áo Quần Xuông Pháp Phục Chất Gấm |Đồ Đi Chùa - Hàng Quảng Châu Cao Cấp",
+    "name": "Set Áo Quần Xuông Pháp Phục Chất Gấm |Đồ Đi Chùa",
     "type": "Set",
     "price": 280000,
     "stock": 400,
     "images": [
-      "assets/catalog-fdc5bc926c222005e86fc8d1.jpg",
+      "assets/cover-g121.jpg",
       "assets/catalog-1f871f4d7e783dd9455e241e.jpg",
       "assets/catalog-1a8826a78c3c52c3eaf7f477.jpg",
       "assets/catalog-2f341466f2aab4ce9f988f43.jpg",
@@ -5837,12 +5837,12 @@ const seedProducts = [
   },
   {
     "id": "GE-22555829293",
-    "name": "GERMIE Váy Linen Chéo Vai Thiết Kế - Hàng Quảng Châu loại 1",
+    "name": "Váy Linen Chéo Vai Thiết Kế - loại 1",
     "type": "Váy",
     "price": 280000,
     "stock": 576,
     "images": [
-      "assets/catalog-86d744864794a6eeab7c479e.jpg",
+      "assets/cover-ge-22555829293.jpg",
       "assets/catalog-4206b261258efc63bd47a274.jpg",
       "assets/catalog-01c9887b0bc502c69ad367c3.jpg",
       "assets/catalog-9ef6c6cb483b209d2482b755.jpg"
@@ -5887,7 +5887,7 @@ const seedProducts = [
     "price": 280000,
     "stock": 575,
     "images": [
-      "assets/catalog-3130137ca07325b8781b26c0.jpg",
+      "assets/cover-ge-22081321250.jpg",
       "assets/catalog-18be1593ad97a145666eb88a.jpg",
       "assets/catalog-41859b3ac44994a7f1b6e9f3.jpg",
       "assets/catalog-210f9afc4a5d113eaa506e14.jpg",
@@ -5928,12 +5928,12 @@ const seedProducts = [
   },
   {
     "id": "GE-21673104628",
-    "name": "Áo Thun Well Done Quảng Châu",
+    "name": "Áo Thun Well Done",
     "type": "Áo",
     "price": 180000,
     "stock": 879,
     "images": [
-      "assets/catalog-06286aa6ef76abd0da6b6dd4.jpg",
+      "assets/cover-ge-21673104628.jpg",
       "assets/catalog-5acd0f2916a902f5f081f57d.jpg"
     ],
     "fabric": "☁️ÁO THUN WELLDONE QUẢNG CHÂU\n__________________________________\n🍀Form rộng, Mix đồ cực xinh.\n🍀chất liệu Thun quảng châu dày dặn, mềm mượt, đứng form.\n🍀Hàng Freesize\n__________________________________\n💖jancarandas - thời trang nữ\n🏪 Shop: Số 7 đường số 6 Tăng Nhơn Phú B, TP. Thủ Đức (Q9 Cũ)",
@@ -5971,12 +5971,12 @@ const seedProducts = [
   },
   {
     "id": "GE-19095556461",
-    "name": "[Thanh Nga Clothing] Váy Tay Dài Phối Chân Váy Lông Vũ Sang Trọng - Hàng Quảng Châu Loại 1",
+    "name": "[Thanh Nga Clothing] Váy Tay Dài Phối Chân Váy Lông Vũ Sang Trọng - Loại 1",
     "type": "Set",
     "price": 320000,
     "stock": 1496,
     "images": [
-      "assets/catalog-2104effd5db10bf562a4d29a.jpg",
+      "assets/cover-ge-19095556461.jpg",
       "assets/catalog-00238f1e911d48e68bb69e5c.jpg",
       "assets/catalog-27a294de913a6f8ae2163346.jpg",
       "assets/catalog-2e88a78d5c71de5fbd70107a.jpg"
@@ -6042,7 +6042,7 @@ const seedProducts = [
     "price": 210000,
     "stock": 290,
     "images": [
-      "assets/catalog-53f15cf7d41e4cb82ab01e0e.jpg",
+      "assets/cover-ge-17789675302.jpg",
       "assets/catalog-3b83947e6f42e79df3d38c86.jpg",
       "assets/catalog-b1cf7cda6c3f82758c614260.jpg",
       "assets/catalog-08798403c93d86e74dd40718.jpg",
@@ -6088,7 +6088,7 @@ const seedProducts = [
     "price": 200000,
     "stock": 294,
     "images": [
-      "assets/catalog-0932bb4da9637d8ad6f5aa8f.jpg",
+      "assets/cover-ge-16784362780.jpg",
       "assets/catalog-6bb60115e9e027d89a66e983.jpg",
       "assets/catalog-5ea9d6ef28d46348138fe4c2.jpg",
       "assets/catalog-6bd1103f792202cc32d5add9.jpg"

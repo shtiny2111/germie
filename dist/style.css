@@ -122,3 +122,7 @@ h3{font-size:clamp(17px,2.1vw,26px);line-height:1.32;letter-spacing:-.02em}
 
 
 .checkout form{margin-top:20px}.checkout .radio{display:flex;align-items:center;gap:8px;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}.checkout .radio:has(input:checked){border-color:var(--burgundy);color:var(--burgundy)}.checkout input[type=radio]{accent-color:var(--burgundy);flex:none}.checkout-summary .btn{width:100%;margin-top:12px}.checkout-summary #order-status:not(:empty){color:var(--burgundy);margin-top:10px}.order-qr .actions{margin-block:12px}.order-qr img[hidden]{display:none}@media(min-width:800px){.checkout-summary{position:sticky;top:104px;align-self:start}}
+
+/* Keep the complete editorial cover visible on product cards and in the gallery. */
+.card-photo img:first-child[src*="/cover-"]{aspect-ratio:1;object-fit:contain}
+.gallery-main img[src*="/cover-"]{aspect-ratio:1;object-fit:contain;background:var(--cream)}
