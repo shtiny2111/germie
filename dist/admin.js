@@ -12,7 +12,7 @@ let imageDraft=[], savingProduct=false;
 const fallbackImage='assets/hero.jpg';
 let page, selected, observerSearch, messageTimer;
 let serverOrders=[], ordersLoaded=false, ordersError=false;
-const catalog = db => db.products ?? publicCatalog ?? seedProducts;
+const catalog = db => publicCatalog ?? db.products ?? seedProducts;
 const btn = (label,data='',primary=false) => `<button type="button" class="btn ${primary?'primary':''}" ${data}>${label}</button>`;
 const editButton = (kind,id) => btn('Sửa',`data-edit="${kind}" data-id="${e(id)}"`);
 const pill = text => `<span class="pill">${e(text)}</span>`;
@@ -286,11 +286,13 @@ function edit(kind,id){
   imageDraft=p.images.slice(0,maxImages).map(url=>({url:Germie.url(url,fallbackImage)}));
   form(id?'Chỉnh sửa sản phẩm':'Thêm sản phẩm',
    input('Mã sản phẩm','id',id??'',`required maxlength="24" pattern="[A-Za-z0-9_\\-]+" ${id?'readonly':''}`)+input('Tên sản phẩm','name',p.name,'required maxlength="120"')+
-   options('Danh mục','type',types,p.type)+input('Giá bán (₫)','price',p.price,'required type="number" min="0" max="100000000"')+
-   input('Tồn kho','stock',p.stock,'type="number" min="0" max="1000000"')+
+   options('Danh mục','type',types,p.type)+(p.variants?.length?
+   `<fieldset class="span"><legend>Giá và tồn kho theo phân loại</legend>${p.variants.map((v,i)=>`<div><strong>${e(v.name)}</strong> ${e(v.sku)}${input('Giá bán (₫)','variant-price-'+i,v.price,'required type="number" min="1" max="100000000"')}${input('Tồn kho','variant-stock-'+i,v.stock,'required type="number" min="0" max="1000000"')}</div>`).join('')}</fieldset>`:
+   input('Giá bán (₫)','price',p.price,'required type="number" min="0" max="100000000"')+
+   input('Tồn kho','stock',p.stock,'type="number" min="0" max="1000000"'))+
    imageEditor()+
    area('Mô tả & chất liệu','fabric',p.fabric)+input('Tiêu đề SEO','seoTitle',p.seoTitle,'maxlength="65"','span')+input('Mô tả SEO','seoDescription',p.seoDescription,'maxlength="160"','span')+
-   `<fieldset class="span"><legend>Màu</legend>${Object.keys(shades).map(x=>check(x,'colors',x,p.colors.includes(x))).join('')}</fieldset><fieldset class="span"><legend>Size</legend>${sizes.map(x=>check(x,'sizes',x,p.sizes.includes(x))).join('')}</fieldset><div class="span">${check('Ẩn khỏi cửa hàng','hidden','yes',p.hidden)}</div>`+del);
+   (p.variants?.length?'':`<fieldset class="span"><legend>Màu</legend>${Object.keys(shades).map(x=>check(x,'colors',x,p.colors.includes(x))).join('')}</fieldset><fieldset class="span"><legend>Size</legend>${sizes.map(x=>check(x,'sizes',x,p.sizes.includes(x))).join('')}</fieldset>`)+`<div class="span">${check('Ẩn khỏi cửa hàng','hidden','yes',p.hidden)}</div>`+del);
   renderImageDraft();
  }
  if(kind==='member'){
@@ -316,11 +318,15 @@ async function saveEdit(formEl){
   const sku=v.id.trim().toUpperCase(), colors=fd.getAll('colors'), stock=v.stock===''?null:Number(v.stock);
   const itemSizes=fd.getAll('sizes');
   if(!id&&list.some(p=>p.id===sku))throw Error('Mã sản phẩm đã tồn tại.');
-  if(!colors.length||!itemSizes.length)throw Error('Chọn ít nhất một màu và một size.');
+  if(!prior?.variants?.length&&(!colors.length||!itemSizes.length))throw Error('Chọn ít nhất một màu và một size.');
   if(!v.name.trim())throw Error('Nhập tên sản phẩm.');
   if(imageDraft.length>maxImages)throw Error('Tối đa 10 ảnh mỗi sản phẩm.');
   const images=await uploadDraft();
   record={...prior,id:sku,name:v.name.trim(),type:v.type,price:Number(v.price),stock,colors,color:colors[0],sizes:itemSizes,images:images.length?images:[fallbackImage],fabric:v.fabric.trim(),seoTitle:v.seoTitle.trim(),seoDescription:v.seoDescription.trim(),hidden:fd.has('hidden')};
+  if(prior?.variants?.length){
+   const variants=prior.variants.map((variant,i)=>({...variant,price:Number(v['variant-price-'+i]),stock:Number(v['variant-stock-'+i])}));
+   Object.assign(record,{variants,price:Math.min(...variants.map(x=>x.price)),stock:variants.reduce((n,x)=>n+x.stock,0),sizes:prior.sizes,colors:prior.colors,color:prior.color});
+  }
  }
  if(kind==='member'){
   const email=v.email.trim().toLowerCase();
@@ -341,6 +347,7 @@ async function saveEdit(formEl){
   if(id&&!current.some(p=>p.id===id))throw Error('Sản phẩm đã bị xóa trong tab khác.');
   latest.products=id?current.map(x=>x.id===id?record:x):[record,...current];
   await api("/api/seo-catalog",latest.products);
+  if(publicCatalog)publicCatalog=latest.products;
   Germie.write(latest);
  }else Germie.write(db);
 }
@@ -391,7 +398,7 @@ document.addEventListener('click',async ev=>{
   if(kind==='product'){
    const db=Germie.read(), remaining=catalog(db).filter(x=>x.id!==id);
    b.disabled=true;
-   try{await api('/api/seo-catalog',remaining);db.products=remaining;Germie.write(db);}
+   try{await api('/api/seo-catalog',remaining);if(publicCatalog)publicCatalog=remaining;db.products=remaining;Germie.write(db);}
    catch(error){b.disabled=false;const line=document.createElement('p');line.setAttribute('role','status');line.textContent=error.message;b.parentElement.after(line);return;}
   }else Germie.update(db=>{db[key]=db[key].filter(x=>x.id!==id);});
   editor.close();render();toast('Đã xóa.');

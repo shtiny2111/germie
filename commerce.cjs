@@ -48,17 +48,27 @@ function qrFor(order){
  return {...order.bank,url:url.href,reference:order.id};
 }
 function receipt(order){return {id:order.id,total:order.total,payment:order.payment,bank:qrFor(order)};}
-function reservations(orders){
+const variantKey=(id,size)=>JSON.stringify([id,size]);
+function reservations(orders,byVariant=false){
  const counts=new Map();
  for(const order of orders){
   if(order.status==='Đã hủy')continue;
-  for(const line of order.lines)counts.set(line.id,(counts.get(line.id)||0)+line.qty);
+  for(const line of order.lines){
+   const key=byVariant?variantKey(line.id,line.size):line.id;
+   counts.set(key,(counts.get(key)||0)+line.qty);
+  }
  }
  return counts;
 }
 function shelf(){
- const counted=reservations(list());
- return seo.catalog().map(p=>p.stock==null?p:{...p,stock:Math.max(0,p.stock-(counted.get(p.id)||0))});
+ const orders=list(), counted=reservations(orders), byVariant=reservations(orders,true);
+ return seo.catalog().map(p=>{
+  if(p.variants?.length){
+   const variants=p.variants.map(v=>({...v,stock:Math.max(0,v.stock-(byVariant.get(variantKey(p.id,v.name))||0))}));
+   return {...p,variants,stock:variants.reduce((sum,v)=>sum+v.stock,0)};
+  }
+  return p.stock==null?p:{...p,stock:Math.max(0,p.stock-(counted.get(p.id)||0))};
+ });
 }
 function place(input){
  if(!input||typeof input!=='object'||!/^[0-9a-f-]{20,48}$/i.test(input.requestId||''))fail('Phiên đặt hàng không hợp lệ. Vui lòng tải lại giỏ hàng.');
@@ -70,19 +80,17 @@ function place(input){
  if(!Array.isArray(input.lines)||input.lines.length<1||input.lines.length>50)fail('Giỏ hàng không hợp lệ.');
  if(!['standard','express'].includes(input.shipping))fail('Chọn phương thức giao hàng.');
  if(!((input.payment==='COD'&&c.cod)||(input.payment==='QR'&&c.qr)))fail('Phương thức thanh toán đã thay đổi. Vui lòng tải lại trang.');
- const catalog=new Map(seo.catalog().filter(p=>!p.hidden).map(p=>[p.id,p])), requested=new Map();
+ const catalog=new Map(shelf().map(p=>[p.id,p])), requested=new Map();
  const lines=input.lines.map(line=>{
   const p=catalog.get(line?.id);
   if(!p||!p.sizes.includes(line.size)||!p.colors.includes(line.color)||!Number.isInteger(line.qty)||line.qty<1||line.qty>50)fail('Một sản phẩm hoặc phân loại trong giỏ không còn khả dụng.');
-  requested.set(p.id,(requested.get(p.id)||0)+line.qty);
-  return {id:p.id,name:p.name,size:line.size,color:line.color,qty:line.qty,price:p.price};
+  const option=p.variants?.find(v=>v.name===line.size);
+  const key=option?variantKey(p.id,line.size):p.id;
+  const qty=(requested.get(key)||0)+line.qty, stock=option?.stock??p.stock;
+  if(stock!=null&&qty>stock)fail('Sản phẩm '+p.name+' không còn đủ hàng.');
+  requested.set(key,qty);
+  return {id:p.id,name:p.name,size:line.size,color:line.color,qty:line.qty,price:option?.price??p.price};
  });
- const reserved=reservations(all);
- for(const [id,qty] of requested){
-  const stock=catalog.get(id).stock;
-  if(stock==null)continue;
-  if(qty+(reserved.get(id)||0)>stock)fail('Sản phẩm '+catalog.get(id).name+' không còn đủ hàng.');
- }
  const express=input.shipping==='express', shipping=express?c.express:c.shipping;
  const total=lines.reduce((sum,l)=>sum+l.qty*l.price,shipping);
  if(!Number.isSafeInteger(total)||total<=0)fail('Tổng tiền đơn hàng không hợp lệ.');

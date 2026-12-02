@@ -37,6 +37,19 @@ function publish(items){
   if(!p||!sku.test(p.id)||ids.has(p.id.toLowerCase())||!text(p.name,120)||!Object.values(types).includes(p.type)||
       !Number.isInteger(p.price)||p.price<0||p.price>100000000||!Array.isArray(p.images)||p.images.length>10||!p.images.every(validImage))throw Error('Có sản phẩm hoặc ảnh không hợp lệ.');
   ids.add(p.id.toLowerCase());
+  const variants=Array.isArray(p.variants)?p.variants.map(v=>{
+   if(!v||!text(v.name,160)||!Number.isInteger(v.price)||v.price<1||v.price>100000000||
+     !Number.isInteger(v.stock)||v.stock<0)throw Error('Có phân loại sản phẩm không hợp lệ.');
+   return {name:text(v.name,160),sku:text(v.sku,80),price:v.price,stock:v.stock};
+  }):null;
+  if(variants?.length){
+   if(new Set(variants.map(v=>v.name)).size!==variants.length)throw Error('Tên phân loại bị trùng.');
+   return {id:p.id,name:text(p.name,120),type:p.type,price:Math.min(...variants.map(v=>v.price)),
+    stock:variants.reduce((total,v)=>total+v.stock,0),variants,sizes:variants.map(v=>v.name),
+    colors:['Mặc định'],color:'Mặc định',images:p.images.length?p.images:['assets/hero.jpg'],
+    fabric:text(p.fabric,10000),sizeChartImage:validImage(p.sizeChartImage)?p.sizeChartImage:'',
+    seoTitle:text(p.seoTitle,65),seoDescription:text(p.seoDescription,160),hidden:p.hidden===true};
+  }
   const colors=Array.isArray(p.colors)?p.colors.filter(x=>['Kem','Đen','Nâu','Xanh'].includes(x)):[];
   const sizes=Array.isArray(p.sizes)?p.sizes.filter(x=>['S','M','L','XL'].includes(x)):[];
   return {id:p.id,name:text(p.name,120),type:p.type,price:p.price,images:p.images.length?p.images:['assets/hero.jpg'],fabric:text(p.fabric,1500),
