@@ -1,0 +1,8 @@
+.local/
+.openai/
+storage/
+node_modules/
+.env
+.env.*
+*.log
+/references/

@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: germie
+    runtime: node
+    plan: starter
+    region: singapore
+    buildCommand: npm install --ignore-scripts --no-audit --no-fund
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: GERMIE_DATA_DIR
+        value: /opt/render/project/src/storage
+      - key: GERMIE_ADMIN_PASSWORD
+        sync: false
+    disk:
+      name: germie-data
+      mountPath: /opt/render/project/src/storage
+      sizeGB: 1
