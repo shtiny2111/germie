@@ -221,7 +221,8 @@ function render(){
   heading('Sản phẩm','Thêm, chỉnh sửa, ẩn hoặc xóa sản phẩm khỏi danh mục.',btn('Thêm sản phẩm','data-edit="product"',true));
   screen.insertAdjacentHTML('beforeend',toolbar('Tìm theo tên, mã, loại'));
   showRows(term=>table(['Sản phẩm','Danh mục','Giá','Tồn kho','Hiển thị',''],matching(catalog(db),term,['name','id','type']).map(p=>[
-   `<div class="row-name"><img src="${e(Germie.url(p.images[0],fallbackImage))}" alt=""><div><strong>${e(p.name)}</strong><br><small>${e(p.id)}</small></div></div>`,e(p.type),format(p.price),p.stock==null?'—':p.stock,p.hidden?pill('Đang ẩn'):pill('Hiển thị'),editButton('product',p.id)]),'Không tìm thấy sản phẩm.'));
+   `<div class="row-name"><img src="${e(Germie.url(p.images[0],fallbackImage))}" alt=""><div><strong>${e(p.name)}</strong><br><small>${e(p.id)}</small></div></div>`,e(p.type),format(p.price),p.stock==null?'—':p.stock,
+   `<div class="actions">${pill(p.hidden?'Đang ẩn':'Đang hiện')}${btn(p.hidden?'Hiện':'Ẩn',`data-product-visibility="${e(p.id)}" data-hidden="${Boolean(p.hidden)}" aria-label="${p.hidden?'Hiện':'Ẩn'} ${e(p.name)}"`)}</div>`,editButton('product',p.id)]),'Không tìm thấy sản phẩm.'));
  }
  if(page==='don-hang'){
   heading('Đơn hàng','Xem đơn từ cửa hàng, cập nhật giao hàng và xác nhận thanh toán.',btn('Làm mới','data-orders-refresh'));
@@ -355,6 +356,25 @@ document.addEventListener('click',async ev=>{
  const b=ev.target.closest('button');if(!b)return;
  if(savingProduct)return;
  const d=b.dataset;
+ if(d.productVisibility){
+  savingProduct=true;
+  b.disabled=true;
+  try{
+   const result=await api('/api/product-visibility',{id:d.productVisibility,hidden:d.hidden!=='true'});
+   const product=catalog(Germie.read()).find(p=>p.id===result.id);
+   if(product)product.hidden=result.hidden;
+   if(page==='san-pham'){
+    const term=$('#admin-search')?.value??'';
+    render();
+    $('#admin-search').value=term;
+    $('#rows').innerHTML=observerSearch(term);
+    [...screen.querySelectorAll('[data-product-visibility]')].find(button=>button.dataset.productVisibility===result.id)?.focus();
+   }
+   toast(result.hidden?'Đã ẩn khỏi cửa hàng.':'Đã hiện trên cửa hàng.');
+  }catch(error){toast(error.message);}
+  finally{savingProduct=false;b.disabled=false;}
+  return;
+ }
  if(d.menuAdd){
   const list=$('[data-menu-group="'+d.menuAdd+'"]');
   if(list.children.length>=12){$('[role=status]',b.closest('form')).textContent='Mỗi nhóm có tối đa 12 mục con.';return;}

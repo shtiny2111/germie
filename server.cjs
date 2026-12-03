@@ -253,6 +253,19 @@ const server=http.createServer(async (req,res)=>{
     if(!loggedIn){json(res,401,{error:'Vui lòng đăng nhập quản trị.'});return;}
     await publishCatalog(req,res);return;
    }
+   if(pathname==='/api/product-visibility'){
+    if(!loggedIn){json(res,401,{error:'Vui lòng đăng nhập quản trị.'});return;}
+    try{
+     const {id,hidden}=await readOrderPayload(req)??{};
+     if(typeof id!=='string'||typeof hidden!=='boolean'){
+      json(res,400,{error:'Trạng thái sản phẩm không hợp lệ.'});return;
+     }
+     const product=seo.setVisibility(id,hidden);
+     if(!product){json(res,404,{error:'Sản phẩm không còn trong danh mục.'});return;}
+     json(res,200,{id:product.id,hidden:Boolean(product.hidden)});
+    }catch(error){if(error.code)throw error;json(res,400,{error:error.message});}
+    return;
+   }
    if(pathname==='/api/product-images'){
     if(!loggedIn){json(res,401,{error:'Vui lòng đăng nhập quản trị.'});return;}
     await uploadImage(req,res);return;

@@ -56,11 +56,24 @@ function publish(items){
    seoTitle:text(p.seoTitle,65),seoDescription:text(p.seoDescription,160),sizes,colors,color:colors[0]||'Kem',
    hidden:p.hidden===true,stock:Number.isInteger(p.stock)&&p.stock>=0?p.stock:null};
  });
+ writeCatalog(normalized);
+ return normalized.filter(p=>!p.hidden).length;
+}
+function writeCatalog(items){
  fs.mkdirSync(path.dirname(snapshot),{recursive:true});
  const temp=snapshot+'.tmp';
- fs.writeFileSync(temp,JSON.stringify(normalized),{mode:0o600});
+ fs.writeFileSync(temp,JSON.stringify(items),{mode:0o600});
  fs.renameSync(temp,snapshot);
- return normalized.filter(p=>!p.hidden).length;
+}
+function setVisibility(id,hidden){
+ const items=catalog(true);
+ const product=items.find(p=>p.id===id);
+ if(!product)return null;
+ if(Boolean(product.hidden)!==hidden){
+  product.hidden=hidden;
+  writeCatalog(items);
+ }
+ return product;
 }
 function describe(p){
  const fabric=p.fabric&&!p.fabric.toLowerCase().includes('đang cập nhật')?' '+p.fabric.replace(/[. ]+$/,'')+'.':'';
@@ -149,4 +162,4 @@ function feed(host){
 function withCatalog(html){
  return html.replace('</body>',()=>'<script type="application/json" id="public-catalog">'+json(catalog(true))+'</script></body>');
 }
-module.exports={page,sitemap,robots,feed,publish,catalog,withCatalog};
+module.exports={page,sitemap,robots,feed,publish,catalog,withCatalog,setVisibility};
